@@ -1,32 +1,40 @@
 # Debabrata Pruseth
 
-### Enterprise AI Architect | Applied AI Researcher | Technology Strategist
+### Enterprise Architecture | AI Engineering | Technology Strategy 
 
-**Bridging Enterprise Architecture, AI Strategy, and Applied Research to solve real-world challenges.**
+**Bridging enterprise AI strategy, solution architecture, and hands-on engineering to design secure, scalable, and responsible AI solutions.**
 
-I am an AI Architect, Applied AI Researcher, and Enterprise Technology Strategist with international experience in enterprise architecture, cloud transformation, and technology initiatives, particularly in banking and financial services.
+I am an **Enterprise AI Architect and Technology Strategist** with international experience spanning banking, financial services, enterprise architecture, cloud transformation, and technology initiatives.
 
-My work focuses on designing, experimenting with, and evaluating **practical, explainable, responsible, and scalable AI solutions** across enterprise and scientific domains.
+My focus is on connecting **AI strategy, architecture, engineering, and governance** — translating business requirements into practical AI solutions that are technically sound, explainable, secure, and aligned with enterprise objectives.
 
-## 🔬 Areas of Expertise & Research
 
-- **Enterprise AI:** AI Architecture, Governance, Agentic AI, LLMs, RAG
-- **Applied AI & ML:** Deep Learning, Explainable AI, Computer Vision, Forecasting
-- **Decision Intelligence:** Mathematical Optimization, Digital Twins, AI-Assisted Decision-Making
-- **Scientific AI:** Geospatial AI, Remote Sensing, Scientific Machine Learning
-- **AI Engineering:** Model Evaluation, Benchmarking, Reproducible Research
-- **Technology Strategy:** Cloud Architecture, Enterprise Transformation, AI Adoption
+## 🏗️ Core Expertise
 
-## 🚀 Featured Projects
-
-| Project | Focus |
+| Domain | Focus Areas |
 |---|---|
-| [AI-Assisted Workload Placement — OptiMind & Gurobi](https://github.com/debabratapruseth/Optimind-Gurobi-Workload-Placement) | AI-driven mathematical optimization for enterprise workload placement |
-| [Smart Model Router for Regulated AI](https://github.com/debabratapruseth/Smart-Model-Router-for-Regulated-AI) | Governance-aware AI model routing and comparative evaluation |
-| [AI-Powered Market Risk Control Cockpit](https://github.com/debabratapruseth/AI-Powered-Market-Risk-Control-Cockpit) | AI-enabled financial risk analytics and decision support |
-| [Langtang Glacier AI Multisensor Analysis](https://github.com/debabratapruseth/Langtang-Glacier-AI-Multisensor-Analysis-of-the-2026-Langtang-Lirung-Event) | Geospatial AI and multisensor environmental analysis |
-| [AI Financial Digital Twin](https://github.com/debabratapruseth/AI-Financial-Digital-Twin) | Simulation of interconnected enterprise and financial risks |
-| [Hybrid Signature Verification & Fraud Detection](https://github.com/debabratapruseth/Hybrid-Signature-Verification-Fraud-Detection-Engine) | Computer vision and AI-assisted fraud detection |
+| **Enterprise AI Strategy** | AI adoption, use-case prioritization, technology roadmaps, business alignment |
+| **AI Solution Architecture** | Enterprise AI architecture, cloud AI platforms, system integration, scalable solution design |
+| **Agentic AI & Generative AI** | AI agents, multi-agent systems, agent orchestration, LLMs, RAG, tool integration |
+| **AI Engineering** | Python, AI/ML implementation, prototyping, model evaluation, benchmarking |
+| **AI Governance & Security** | Responsible AI, explainability, guardrails, risk controls, observability, human oversight |
+| **Decision Intelligence** | Mathematical optimization, digital twins, simulation, AI-assisted decision-making |
+| **Enterprise Transformation** | Cloud transformation, technology strategy, stakeholder alignment, AI adoption |
+
+
+## 🚀 Featured AI Architecture & Engineering Projects
+
+My GitHub portfolio explores **enterprise AI use cases, solution architectures, engineering implementations, and technical evaluation**.
+
+| Project | Architecture & Engineering Focus |
+|---|---|
+| [Smart Model Router for Regulated AI](https://github.com/debabratapruseth/Smart-Model-Router-for-Regulated-AI) | Governance-aware AI routing, model selection, architectural trade-offs, and comparative evaluation |
+| [AI-Powered Market Risk Control Cockpit](https://github.com/debabratapruseth/AI-Powered-Market-Risk-Control-Cockpit) | AI-enabled financial risk analytics, monitoring, and decision support |
+| [AI-Assisted Workload Placement — OptiMind & Gurobi](https://github.com/debabratapruseth/Optimind-Gurobi-Workload-Placement) | AI-assisted mathematical optimization for enterprise workload placement |
+| [AI Financial Digital Twin](https://github.com/debabratapruseth/AI-Financial-Digital-Twin) | Financial risk simulation, scenario analysis, and decision intelligence |
+| [Hybrid Signature Verification & Fraud Detection](https://github.com/debabratapruseth/Hybrid-Signature-Verification-Fraud-Detection-Engine) | Computer vision, identity verification, and AI-assisted fraud detection |
+| [Langtang Glacier AI Multisensor Analysis](https://github.com/debabratapruseth/Langtang-Glacier-AI-Multisensor-Analysis-of-the-2026-Langtang-Lirung-Event) | Multisensor data processing, geospatial AI, and environmental analytics |
+
 
 ## 🌐 Research & Professional Presence
 
